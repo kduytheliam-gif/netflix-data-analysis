@@ -24,6 +24,7 @@ netflix-data-analysis/
 ├── .gitignore                   # Ignored files and directories
 ├── requirements.txt             # Project dependencies
 └── README.md                    # Project documentation
+'''
 
 ## 🔍 Key Insights 
 
@@ -52,3 +53,6 @@ pip install -r requirements.txt
 
 4.Launch the notebook:
 jupyter notebook notebooks/netflix_eda.ipynb
+
+## 📄 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
