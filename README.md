@@ -24,7 +24,7 @@ netflix-data-analysis/
 ├── .gitignore                   # Ignored files and directories
 ├── requirements.txt             # Project dependencies
 └── README.md                    # Project documentation
-'''
+```
 
 ## 🔍 Key Insights 
 
